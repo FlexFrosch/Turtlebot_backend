@@ -238,6 +238,13 @@ uvicorn.log
 .DS_Store
 Thumbs.db
 
-# IDE
+# IDEso
 .idea/
 .vscode/
+
+.venv/
+.idea/
+__pycache__/
+.pytest_cache/
+*.db
+.env
